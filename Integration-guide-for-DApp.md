@@ -15,7 +15,7 @@
 5. Accept connection in the Nova Wallet and make sure that DApp interface switches to the connected state (address from the Nova Wallet displays correctly);
 6. Initiate transaction from DApp interface and make sure that the transaction confirmation screen appears in the Nova Wallet;
 7. If you encountered any issues and want to debug website, you can do the following:
-    * Contact us either [in telegram](https://t.me/novawallet) or by [by email](mailto://support@novawallet.io) to obtain debuggable build
+    * Contact us either [in telegram](https://t.me/novawallet) or by [by email](mailto:support@novawallet.io) to obtain debuggable build
     * Open web page you want to debug in debuggable version of Nova
     * If you are using Android, open Google Chrome on PC, go to `chrome://inspect/#devices` and connect to the debugger
     * You will be able to use standard set of devtools, such as console, DOM tree inspector and others
